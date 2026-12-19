@@ -6,7 +6,6 @@ A data analysis project investigating how Airbnb listing prices vary across room
 The analysis uses statistical testing, exploratory data analysis and data visualization to examine pricing patterns, listing characteristics and the relationship between accommodation capacity and advertised prices.
 
 ## Table of Contents
-
 - [Project Overview](#project-overview)
 - [Data](#data)
 - [Methods and Tools](#methods-and-tools)
@@ -16,7 +15,6 @@ The analysis uses statistical testing, exploratory data analysis and data visual
 - [Limitations](#limitations)
 
 ## Project Overview
-
 **Research Question:** How does advertised Airbnb listing price vary across room types within individual cities?
 
 This project explores:
@@ -62,9 +60,12 @@ Python, pandas, Polars, NumPy, SciPy, Matplotlib, Seaborn, Jupyter. Kruskal-Wall
 2. Put the four data files in `data/raw/`
 3. Run the notebook top to bottom
 
+
 ## Key decisions and assumptions
-- 113 listings with price = 0 excluded
-- Prices analysed within each city only (no currency field)
+- **Invalid prices:** 113 listings with a price of zero were excluded.
+- **Currency:** Prices were analysed within each city because the dataset did not contain a currency field. No direct cross-city price comparisons were made.
+- **Extreme prices:** Extreme values were retained in the primary analysis because they could not be verified as errors. A sensitivity check excluding the top 1% of prices in each city produced essentially unchanged statistical conclusions.
+- **City selection:** Paris, New York and Sydney were selected because they had the three largest listing samples in the dataset and sufficient observations across all four room types to support within-city statistical comparisons.
 
 ## Limitations
 Advertised prices, not revenue; no occupancy data; reviews show activity, not satisfaction; associations, not causation.
