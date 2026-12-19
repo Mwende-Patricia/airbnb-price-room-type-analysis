@@ -55,11 +55,46 @@ Python, pandas, Polars, NumPy, SciPy, Matplotlib, Seaborn, Jupyter. Kruskal-Wall
 ### 7. Review Scores
 ![Review Scores](Figures/figures/05_review_scores.png)
 
-## How to reproduce
-1. `pip install -r requirements.txt`
-2. Put the four data files in `data/raw/`
-3. Run the notebook top to bottom
 
+## Key Findings
+
+### 1. Room type is associated with advertised prices
+
+Kruskal-Wallis tests found statistically significant differences in advertised prices across room types in all three cities (p < 0.001).
+
+The effect was large in New York (ε² = 0.41) and Sydney (ε² = 0.43), but smaller in Paris (ε² = 0.08). Dunn post-hoc comparisons confirmed differences between most room-type pairs.
+
+### 2. Accommodation capacity is positively associated with price
+
+Spearman correlation results showed a positive association between accommodation capacity and advertised price across all three cities:
+
+- New York: ρ = 0.55
+- Paris: ρ = 0.53
+- Sydney: ρ = 0.68
+
+Listings accommodating more guests generally had higher advertised prices.
+
+### 3. Bedrooms are positively associated with price
+
+The number of bedrooms was also positively associated with advertised price:
+
+- New York: ρ = 0.45
+- Paris: ρ = 0.48
+- Sydney: ρ = 0.65
+
+The strongest association was observed in Sydney.
+
+### 4. Review activity has a weak relationship with review scores
+
+Review count had a weak negative association with listing review scores (ρ = -0.123, p < 0.001).
+
+Although statistically significant, the relationship was small and does not establish that increased review activity leads to lower ratings.
+
+### 5. Findings were robust to extreme prices
+
+Removing the top 1% of advertised prices in each city did not materially change the results. The effect sizes remained approximately 0.42 in New York, 0.08 in Paris and 0.43 in Sydney.
+
+This suggests that the observed room-type differences were not driven solely by extreme listings.
 
 ## Key decisions and assumptions
 - **Invalid prices:** 113 listings with a price of zero were excluded.
@@ -69,5 +104,10 @@ Python, pandas, Polars, NumPy, SciPy, Matplotlib, Seaborn, Jupyter. Kruskal-Wall
 
 ## Limitations
 Advertised prices, not revenue; no occupancy data; reviews show activity, not satisfaction; associations, not causation.
+
+## How to reproduce
+1. `pip install -r requirements.txt`
+2. Put the four data files in `data/raw/`
+3. Run the notebook top to bottom
 
 Author: Patricia Mwende Mutuku
