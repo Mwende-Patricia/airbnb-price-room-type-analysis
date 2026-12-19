@@ -10,29 +10,28 @@ Not included in this repo (size and distribution restrictions). Place the files 
 ## Methods
 Python, pandas, Polars, NumPy, SciPy, Matplotlib, Seaborn, Jupyter. Kruskal-Wallis and Dunn tests, Spearman correlation, effect sizes.
 
-
 ## Visualizations
 
 ### 1. Log Airbnb Prices by City
-![Log Price by City](figures/01_log_price_by_city.png)
+![Log Price by City](Figures/figures/01_log_price_by_city.png)
 
 ### 2. Price Distribution by Room Type – New York
-![New York Price Distribution](figures/02_boxplot_NewYork.png)
+![New York Price Distribution](Figures/figures/02_boxplot_NewYork.png)
 
 ### 3. Price Distribution by Room Type – Paris
-![Paris Price Distribution](figures/02_boxplot_Paris.png)
+![Paris Price Distribution](Figures/figures/02_boxplot_Paris.png)
 
 ### 4. Price Distribution by Room Type – Sydney
-![Sydney Price Distribution](figures/02_boxplot_Sydney.png)
+![Sydney Price Distribution](Figures/figures/02_boxplot_Sydney.png)
 
 ### 5. Room Type Distribution
-![Room Type Counts](figures/03_room_type_counts.png)
+![Room Type Counts](Figures/figures/03_room_type_counts.png)
 
 ### 6. Accommodation Capacity vs Price
-![Capacity vs Price](figures/04_capacity_vs_price.png)
+![Capacity vs Price](Figures/figures/04_capacity_vs_price.png)
 
 ### 7. Review Scores
-![Review Scores](figures/05_review_scores.png)
+![Review Scores](Figures/figures/05_review_scores.png)
 
 ## How to reproduce
 1. `pip install -r requirements.txt`
