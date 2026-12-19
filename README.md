@@ -1,10 +1,7 @@
 # Airbnb Pricing Across Room Types: A Within-City Statistical Analysis
 
-Data Science track, AnalystLab Africa Experience Lab Internship (Week 1).
-
 ## Purpose
 How does advertised Airbnb listing price vary across room types within individual cities?
-Supporting questions: [list yours].
 
 ## Data
 Supplied by AnalystLab Africa: Listings.csv (279,712 rows), Reviews.csv (5,373,143 rows) and two data dictionaries.
@@ -24,6 +21,6 @@ Python, pandas, Polars, NumPy, SciPy, Matplotlib, Seaborn, Jupyter. Kruskal-Wall
 - [extreme price rule], [chosen cities and why]
 
 ## Limitations
-Advertised prices, not revenue; no occupancy data; reviews show activity, not satisfaction; associations, not causation. [add the rest]
+Advertised prices, not revenue; no occupancy data; reviews show activity, not satisfaction; associations, not causation.
 
 Author: Patricia Mwende Mutuku
